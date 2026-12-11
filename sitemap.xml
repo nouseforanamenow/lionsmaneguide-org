@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://lionsmaneguide.org/blog/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -78,6 +78,11 @@
   <url>
     <loc>https://lionsmaneguide.org/blog/lions-mane-tea/</loc>
     <lastmod>2026-10-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lionsmaneguide.org/blog/lions-mane-with-coffee/</loc>
+    <lastmod>2026-11-05</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
